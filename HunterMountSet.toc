@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: Hunter Mount Set
+## Notes: Swap riding gear on mount and mining gloves on vein hover, then restore your previous items.
+## Author: maxitoon
+## Version: 1.0.1-beta.1
+## Dependencies: EquipmentForever
+## SavedVariablesPerCharacter: HunterMountSetDB
+
+Core.lua
